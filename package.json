@@ -1,0 +1,27 @@
+{
+  "name": "restful-api-backend-node.js-project",
+  "version": "1.0.0",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "dev": "nodemon index.js"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Ritik7Maini/RESTful-API-backend-Node.js-project.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/Ritik7Maini/RESTful-API-backend-Node.js-project/issues"
+  },
+  "homepage": "https://github.com/Ritik7Maini/RESTful-API-backend-Node.js-project#readme",
+  "description": "",
+  "dependencies": {
+    "express": "^5.1.0"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.10"
+  }
+}
